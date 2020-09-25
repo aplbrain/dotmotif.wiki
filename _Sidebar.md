@@ -4,6 +4,7 @@
  - [Real Science](MICrONS-Example)
 ### Motif Design
  - [Attributes & Constraints](Attributes)
+ - [DotMotif Constructor Arguments](Constructor-Arguments)
 ### Graph Theory
  - [Automorphisms](Automorphisms)
 ### Troubleshooting

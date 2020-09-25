@@ -1,8 +1,8 @@
 Hi! It's super unlikely that you actually want to be on this page, unless you're debugging weird parser-level silliness in the DotMotif codebase.
 
-The following is an Extended Backus-Naur Form definition of the DotMotif language:
+The following is an Extended Backus-Naur Form definition of the DotMotif language. The definitive version of this file lives [here](https://github.com/aplbrain/dotmotif/blob/master/dotmotif/parsers/v2/grammar.lark).
 
-The definitive version of this file lives [here](https://github.com/aplbrain/dotmotif/blob/master/dotmotif/parsers/v2/grammar.lark).
+# v2.0 (Current)
 
 ```yml
 // See Extended Backus-Naur Form for more details.
@@ -128,4 +128,16 @@ DOUBLE_QUOTED_STRING  : /"[^"]*"/
 %import common.SIGNED_NUMBER  -> NUMBER
 %import common.WS
 %ignore WS
+```
+
+# v1.0 (October 23, 2018)
+
+```
+S -> T
+T -> nERn   | TDT | c  | ε
+R -> >      | +   | ~  | ?
+E -> -      | !   | ?
+D -> ;      | \n
+n -> /\S+/
+c -> /\#.*/
 ```

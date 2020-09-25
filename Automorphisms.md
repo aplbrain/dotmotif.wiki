@@ -1,5 +1,3 @@
-# Automorphisms
-
 DotMotif can be instructed to automatically handle automorphisms or _not_, depending on your use-case. For example, in the following graph:
 
 <img src='https://g.gravizo.com/svg?

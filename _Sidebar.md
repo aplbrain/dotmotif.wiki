@@ -5,6 +5,7 @@
 ### Motif Design
  - [Attributes & Constraints](Attributes)
  - [DotMotif Constructor Arguments](Constructor-Arguments)
+ - [Language Specification](Language-Spec)
 ### Graph Theory
  - [Automorphisms](Automorphisms)
 ### Troubleshooting

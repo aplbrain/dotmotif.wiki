@@ -1,0 +1,1 @@
+If you are arriving here for the first time, you may want to learn about [Getting Started](Getting Started) with DotMotif. If you haven't already, you can follow [this guide](Installing) to install DotMotif and its dependencies.

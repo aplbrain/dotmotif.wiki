@@ -1,13 +1,13 @@
 Once you have [installed DotMotif](Installing), you can import it into a Python kernel with the following:
 
 ```python
-from dotmotif import dotmotif
+from dotmotif import Motif
 ```
 
 This will enable you to start building queries right away:
 
 ```python
-motif = dotmotif().from_motif("""
+motif = Motif("""
 # My Awesome Motif
 
 Nose_Cell -> Brain_Cell
@@ -177,7 +177,7 @@ dotmotif().from_motif('impossible.motif')
 This compile-time error will save you tons of time because dotmotif will warn you ahead of time that the motif cannot possibly exist in your haystack graph. If you want to deliberately ignore this issue and still send this query for searching, you can specify a list of `validators` in your dotmotif instantiation:
 
 ```python
-dotmotif.dotmotif(validators=[]).from_motif(m)
+Motif(" # my motif ... ", validators=[])
 ```
 
 This empty list overrides the default list of validators, which includes a built-in `DisagreeingEdgesValidator`. It's not recommended that you do this — but it is _possible_.

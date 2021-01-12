@@ -11,5 +11,8 @@
  - [Automorphisms](Automorphisms)
  - [Supported Executors](Executors)
 
+### Using Graph Databases
+ - [Neo4j](Neo4j)
+
 ### Troubleshooting
  - [Neo4jExecutor](Troubleshooting-Neo4jExecutor)

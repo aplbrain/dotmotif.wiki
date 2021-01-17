@@ -92,8 +92,8 @@ A -> B;
 | > |
 | <= |
 | >= |
-| != | OR <> |
-| = | OR == |
+| != OR <> |  |
+| = OR == |  |
 | in | Edge value is contained within the value specified. For example, `[name in "1234567890"]` will return edges with `name: 1`, `name: 23`, or `name: 6789`. |
 | contains | Edge value contains the value specified. For example, `[name contains "GABA"]` will return edges with `name: GABA1`, `name: GABAergic`, or `name: GABALLAMA`. |
 
@@ -105,7 +105,11 @@ A -> B;
 | > |
 | <= |
 | >= |
-| != | OR <> |
-| = | OR == |
+| != OR <> | |
+| = OR == | |
 | in | Node value is contained within the value specified. For example, `A.name in "1234567890"` will return nodes with `name: 1`, `name: 23`, or `name: 6789`. |
-| contains | Node value contains the value specified. For example, `A.name contains "GABA"` will return nodes with `name: GABA1`, `name: GABAergic`, or `name: GABALLAMA`. |
+| contains | Node value contains the value specified. For example, `A.name contains "GABA"` will return nodes with `name: GABA1`, `name: GABAergic`, or `name: GABALLAMA`.|
+
+---
+
+The `contains` and `in` operators may be negated by prepending a `!`: `A.name !contains "foo"` or `A.type !in "AEIOU"`.

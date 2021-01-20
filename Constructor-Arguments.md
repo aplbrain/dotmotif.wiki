@@ -21,4 +21,4 @@ You can also pass additional keyword arguments to this constructor to achieve di
 | `limit`                 | `int`: `None`                         | A limit (if any) to impose on the quantity of query results.                                               |
 | `parser`                | `dotmotif.parser.Parser`              | If specified, which Motif parser to use. Defaults to the latest version.                                   |
 | `pretty_print`          | `bool`: `True`                        | **Deprecated.** If outputs from this motif query should be printed in a human-readable format.             |
-| `validators`            | `List[dotmotif.validators.Validator]` | A list of validators to use to verify the motif at compilation and optimization time.                      |
+| `validators`            | List of `dotmotif.Validator` | A list of validators to use to verify the motif at compilation and optimization time.                      |

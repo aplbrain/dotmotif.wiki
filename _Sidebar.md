@@ -9,6 +9,7 @@
 
 ### Graph Theory & Graph Management
  - [Automorphisms](Automorphisms)
+ - [Monomorphisms vs Isomorphisms](Mono-Iso)
  - [Supported Executors](Executors)
 
 ### Using Graph Databases

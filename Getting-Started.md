@@ -165,9 +165,9 @@ If you're paying attention, you'll notice right away that something is wrong her
 Luckily, the DotMotif Python package will complain when you try to compile this:
 
 ```python
-from dotmotif import dotmotif
+from dotmotif import Motif
 
-dotmotif().from_motif('impossible.motif')
+Motif('impossible.motif')
 ```
 
 ```python

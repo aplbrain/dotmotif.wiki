@@ -1,19 +1,14 @@
 DotMotif can be instructed to automatically handle automorphisms or _not_, depending on your use-case. For example, in the following graph:
 
-<img src='https://g.gravizo.com/svg?
- digraph G {
-   A -> C;
-   B -> C;
- }
-'/>
+```
+(A) -> (C) <- (B)
+```
 
 With the following motif:
 
-<img src='https://g.gravizo.com/svg?
- digraph G {
-   x -> y
- }
-'/>
+```
+x -> y
+```
 
 You may want to get the following results:
 

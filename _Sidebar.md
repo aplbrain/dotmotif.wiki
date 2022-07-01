@@ -12,8 +12,10 @@
  - [Monomorphisms vs Isomorphisms](Mono-Iso)
  - [Supported Executors](Executors)
 
-### Using Graph Databases
+### Executors
+ - [Executor List](Executors)
  - [Neo4j](Neo4j)
+ - [NetworkX and GrandIso](NetworkXExecutor)
 
 ### Troubleshooting
  - [Neo4jExecutor](Troubleshooting-Neo4jExecutor)

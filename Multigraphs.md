@@ -26,15 +26,3 @@ E = GrandIsoExecutor(graph=g, multigraph_edge_match="any")
 
 
 If 'any', then any edge between nodes can match the constraints to satisfy the motif. If 'all', then all edges between nodes must match the constraints to satisfy the motif.
-
-
-
-
-
-
-
-
-
-
-
-Message Ilenna

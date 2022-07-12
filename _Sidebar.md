@@ -10,7 +10,7 @@
 
 ### Graph Theory & Graph Management
  - [Automorphisms](Automorphisms)
- - [Monomorphisms vs Isomorphisms](Monomorphisms-and-Isomorphisms)
+ - [Monomorphisms vs Isomorphisms](Monomorphism-and-Isomorphism)
  - [Supported Executors](Executors)
 
 ### Executors

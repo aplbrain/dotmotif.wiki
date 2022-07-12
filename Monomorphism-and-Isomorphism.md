@@ -1,5 +1,11 @@
 There is an important distinction between subgraph _isomorphism_ and subgraph _monomorphism_. In this page we will discuss both, but you should not treat this as a formal mathematical guide/proof/definition. For that, I recommend the Wikipedia pages on [Monomorphism](https://en.wikipedia.org/wiki/Monomorphism) and [Isomorphism](https://en.wikipedia.org/wiki/Isomorphism).
 
+If you've been using another search algorithm and you can't figure out why you're getting the wrong number of search results (or [maybe no query results at all](https://stackoverflow.com/questions/60820193/networkx-digraphmatcher-returns-no-results-on-directed-graphs/60822751#60822751)!), you may have found the culprit.
+
+> **Interactive examples in Binder:**
+>
+> [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gist/j6k4m8/0c02425a2efebef9dfe27f28b23d1703/HEAD)
+
 ## High-Level Differences
 
 Subgraph isomorphisms and subgraph monomorphisms are similar in that they are both mappings of a subgraph structure to subsets of vertices in a host graph. But whereas monomorphism mappings occur ANY time the subgraph appears, isomorphisms relate ONLY to when the induced subgraph of the match in the host is a perfect match to the motif.

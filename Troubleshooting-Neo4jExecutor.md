@@ -1,5 +1,9 @@
 # Troubleshooting `dotmotif.Neo4jExecutor`
 
+> [!WARNING]
+> This page is primarily relevant to the `dotmotif` library prior to `v0.15.0`.
+
+
 The Neo4j executor has a lot of moving parts, so here are some frequently encountered issues and how to solve them.
 
 ## Best-Practices

@@ -1,6 +1,8 @@
 DotMotif comes with a Neo4jExecutor to enable motif queries in a [Neo4j](https://neo4j.com/) database. This tool makes certain assumptions about your Neo4j database (implementation details [here](https://github.com/aplbrain/dotmotif/blob/master/dotmotif/executors/Neo4jExecutor.py)).
 
-If you do not have a Neo4j database but want to use some of the performance advantages of a graph database, DotMotif also includes the logic to provision a Docker container and ingest a dataset from a CSV edgelist, NetworkX dataset, or pandas DataFrame.
+If you do not have a Neo4j database but want to use some of the performance advantages of a graph database, DotMotif prior to `v0.15.0` also includes the logic to provision a Docker container and ingest a dataset from a CSV edgelist, NetworkX dataset, or pandas DataFrame.
+
+As of version `v0.15.0` this logic has been extracted to a separate tool [Tamarind](https://github.com/aplbrain/tamarind).
 
 With the Docker daemon running, you can simply pass a graph as usual to a Neo4jExecutor:
 
